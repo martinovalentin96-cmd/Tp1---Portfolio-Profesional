@@ -1,0 +1,111 @@
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #050505, #111111, #1a1a1a);
+    margin: 0;
+    padding: 0;
+}
+
+.Navegacion {
+    background-color: #0d0d0d;
+    border-bottom: 3px solid #b30000;
+    padding: 15px 30px;
+}
+
+.Lista_navegacion {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.Lista_navegacion a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.Lista_navegacion a:hover {
+    background-color: #b30000;
+}
+
+.Contenedor {
+    width: 85%;
+    max-width: 1150px;
+    margin: 40px auto;
+}
+
+.Habilidades {
+    background: white;
+    padding: 35px;
+    border-radius: 18px;
+    border-top: 6px solid #b30000;
+    box-shadow: 0 10px 28px rgba(255, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.Titulo h1 {
+    margin: 0;
+    font-size: 34px;
+    color: #111111;
+    text-align: center;
+}
+
+.Contenido_habilidades p {
+    font-size: 18px;
+    line-height: 1.9;
+    color: #2b2b2b;
+    text-align: justify;
+    margin: 0;
+}
+
+.Subtitulo {
+    margin: 0;
+    font-size: 24px;
+    color: #111111;
+    border-left: 5px solid #b30000;
+    padding-left: 12px;
+}
+
+#Lista_habilidades {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.Direccion a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background-color: #b30000;
+    border: 1px solid #b30000;
+    transition: 0.3s;
+}
+
+.Direccion a:hover {
+    background-color: #8f0000;
+    border-color: #8f0000;
+    transform: translateX(6px);
+}
+
+.Pie_pagina {
+    background-color: #0d0d0d;
+    border-top: 3px solid #b30000;
+    text-align: center;
+    padding: 20px;
+    color: white;
+    margin-top: 40px;
+}
