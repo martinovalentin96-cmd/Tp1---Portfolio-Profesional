@@ -1,96 +1,62 @@
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #050505, #111111, #1a1a1a);
-    margin: 0;
-}
-
-.Navegacion {
-    background-color: #0d0d0d;
-    border-bottom: 3px solid #b30000;
-    padding: 15px 30px;
-}
-
-.Lista_navegacion {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.Lista_navegacion a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 14px;
-    border-radius: 10px;
-}
-
-.Lista_navegacion a:hover {
-    background-color: #b30000;
-}
-
-.Contenedor {
-    width: 85%;
-    max-width: 1000px;
-    margin: 40px auto;
-}
-
-.Redes {
-    background: white;
-    padding: 35px;
-    border-radius: 18px;
-    border-top: 6px solid #b30000;
-    box-shadow: 0 10px 28px rgba(255, 0, 0, 0.15);
+.Proyectos {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 24px;
 }
 
-.Titulo h1 {
-    margin: 0;
-    text-align: center;
-    color: #111;
-}
-
-.Redes h2 {
-    color: #111;
-    border-left: 5px solid #b30000;
-    padding-left: 12px;
-    margin: 0;
-}
-
-#Lista_redes {
-    list-style: none;
-    margin: 0;
-    padding: 0;
+.Tarjetas {
     display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
+    flex-direction: column;
+    gap: 24px;
 }
 
-.Red_social a {
-    display: inline-block;
+.Card {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    border-radius: 18px;
+    padding: 24px;
+}
+
+body.modo-oscuro .Card {
+    background: #1a1a22;
+    border-left: 6px solid #7b2cbf;
+}
+
+body.modo-claro .Card {
+    background: #f7ecd9;
+    border-left: 6px solid #d4a373;
+}
+
+.Card h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+body.modo-oscuro .Card h2 {
     color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 14px;
-    border-radius: 10px;
-    background-color: #b30000;
 }
 
-.Red_social a:hover {
-    background-color: #8f0000;
-    transform: translateX(6px);
+body.modo-claro .Card h2 {
+    color: #111111;
 }
 
-.Pie_pagina {
-    background-color: #0d0d0d;
-    border-top: 3px solid #b30000;
+.Imagen_proyecto {
     text-align: center;
-    padding: 20px;
-    color: white;
-    margin-top: 40px;
+}
+
+.Imagen_proyecto img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 18px;
+}
+
+body.modo-oscuro .Imagen_proyecto img {
+    border: 3px solid #7b2cbf;
+    box-shadow: 0 10px 22px rgba(123, 44, 191, 0.24);
+}
+
+body.modo-claro .Imagen_proyecto img {
+    border: 3px solid #d4a373;
+    box-shadow: 0 10px 22px rgba(212, 163, 115, 0.22);
 }

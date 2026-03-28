@@ -1,108 +1,11 @@
-body {
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg, #050505, #111111, #1a1a1a);
-    margin: 0;
-}
-
-.Navegacion {
-    background-color: #0d0d0d;
-    border-bottom: 3px solid #b30000;
-    padding: 15px 30px;
-}
-
-.Lista_navegacion {
-    list-style: none;
-    margin: 0;
-    padding: 0;
-    display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap;
-}
-
-.Lista_navegacion a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 14px;
-    border-radius: 10px;
-}
-
-.Lista_navegacion a:hover {
-    background-color: #b30000;
-}
-
-.Contenedor {
-    width: 85%;
-    max-width: 1100px;
-    margin: 40px auto;
-}
-
-.Experiencia {
-    background: white;
-    padding: 35px;
-    border-radius: 18px;
-    border-top: 6px solid #b30000;
-    box-shadow: 0 10px 28px rgba(255, 0, 0, 0.15);
-    display: flex;
-    flex-direction: column;
-    gap: 25px;
-}
-
-.Titulo h1 {
-    margin: 0;
-    text-align: center;
-    color: #111;
-}
-
 .Tarjetas {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 24px;
 }
 
 .Card {
-    background: linear-gradient(135deg, #ffffff, #f3f3f3);
-    border-left: 6px solid #b30000;
-    border-radius: 14px;
-    padding: 22px;
     display: flex;
     flex-direction: column;
-    gap: 15px;
-}
-
-.Card h2 {
-    margin: 0;
-    color: #b30000;
-}
-
-.Card p {
-    margin: 0;
-    line-height: 1.9;
-    color: #2b2b2b;
-}
-
-.Card a {
-    display: inline-block;
-    width: fit-content;
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px 14px;
-    border-radius: 10px;
-    background-color: #b30000;
-}
-
-.Card a:hover {
-    background-color: #8f0000;
-    transform: translateX(6px);
-}
-
-.Pie_pagina {
-    background-color: #0d0d0d;
-    border-top: 3px solid #b30000;
-    text-align: center;
-    padding: 20px;
-    color: white;
-    margin-top: 40px;
+    gap: 16px;
 }
