@@ -31,28 +31,35 @@
                 <h1>Formulario de Contacto</h1>
             </header>
 
-            <h2>Enviame un mensaje</h2>
+            <h2 class="Subtitulo">Envíame un mensaje</h2>
 
-            <form action="#" method="post">
+            <form
+                action="https://formspree.io/f/meepenjr"
+                method="POST"
+                class="Formulario_contacto"
+            >
                 <div class="Campo_formulario">
                     <label for="nombre">Nombre</label>
-                    <input type="text" id="nombre" name="nombre">
+                    <input type="text" id="nombre" name="nombre" required>
                 </div>
 
                 <div class="Campo_formulario">
                     <label for="correo">Correo electrónico</label>
-                    <input type="email" id="correo" name="correo">
+                    <input type="email" id="correo" name="email" required>
                 </div>
 
                 <div class="Campo_formulario">
                     <label for="asunto">Asunto</label>
-                    <input type="text" id="asunto" name="asunto">
+                    <input type="text" id="asunto" name="asunto" required>
                 </div>
 
                 <div class="Campo_formulario">
                     <label for="mensaje">Mensaje</label>
-                    <textarea id="mensaje" name="mensaje" rows="6"></textarea>
+                    <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
                 </div>
+
+                <input type="hidden" name="_subject" value="Nuevo mensaje desde el portfolio">
+                <input type="hidden" name="_captcha" value="false">
 
                 <div class="Boton_formulario">
                     <button type="submit">Enviar</button>
