@@ -20,8 +20,21 @@
     box-sizing: border-box;
 }
 
-body {
-    font-family: Arial, sans-serif;
+body,
+section,
+div,
+article,
+p,
+h1,
+h2,
+h3,
+a,
+li,
+label,
+button,
+input,
+textarea {
+    font-family: 'Poppins', sans-serif;
     margin: 0;
     padding: 0;
     transition: background 0.3s, color 0.3s;
@@ -72,7 +85,7 @@ body.modo-claro .Navegacion {
 .Lista_navegacion a,
 .Lista_navegacion a:visited {
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
     padding: 10px 14px;
     border-radius: 12px;
     transition: 0.3s;
@@ -108,7 +121,7 @@ body.modo-claro .Lista_navegacion a:focus {
     border: none;
     border-radius: 12px;
     padding: 10px 16px;
-    font-weight: bold;
+    font-weight: 600;
     cursor: pointer;
     transition: 0.3s;
 }
@@ -160,6 +173,7 @@ body.modo-claro section {
     font-size: 34px;
     text-align: center;
     letter-spacing: 1px;
+    font-weight: 700;
 }
 
 body.modo-oscuro .Titulo h1,
@@ -178,6 +192,7 @@ body.modo-claro .Nombre h1 {
     margin: 0 0 16px 0;
     padding-left: 12px;
     font-size: 24px;
+    font-weight: 600;
 }
 
 body.modo-oscuro .Subtitulo,
@@ -198,6 +213,7 @@ p,
 label {
     line-height: 1.9;
     font-size: 18px;
+    font-weight: 400;
 }
 
 body.modo-oscuro p,
@@ -219,7 +235,7 @@ body.modo-claro label {
 .Boton_formulario button {
     display: inline-block;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 600;
     padding: 11px 16px;
     border-radius: 12px;
     color: white;
@@ -295,6 +311,7 @@ form {
     padding: 14px;
     border-radius: 14px;
     font-size: 15px;
+    font-weight: 400;
     transition: 0.3s;
 }
 
@@ -317,6 +334,11 @@ body.modo-claro .Campo_formulario textarea {
     resize: vertical;
 }
 
+a,
+a:visited {
+    color: inherit;
+}
+
 @media (max-width: 900px) {
     .Navegacion {
         padding-top: 20px;
@@ -333,9 +355,4 @@ body.modo-claro .Campo_formulario textarea {
     #boton-tema:hover {
         transform: translateX(50%) scale(1.04);
     }
-}
-
-a,
-a:visited {
-    color: inherit;
 }

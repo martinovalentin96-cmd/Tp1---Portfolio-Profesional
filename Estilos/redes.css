@@ -1,62 +1,26 @@
-.Proyectos {
+.Redes {
     display: flex;
     flex-direction: column;
     gap: 24px;
 }
 
-.Tarjetas {
-    display: flex;
-    flex-direction: column;
-    gap: 24px;
-}
-
-.Card {
-    display: flex;
-    flex-direction: column;
-    gap: 18px;
-    border-radius: 18px;
-    padding: 24px;
-}
-
-body.modo-oscuro .Card {
-    background: #1a1a22;
-    border-left: 6px solid #7b2cbf;
-}
-
-body.modo-claro .Card {
-    background: #f7ecd9;
-    border-left: 6px solid #d4a373;
-}
-
-.Card h2 {
+#Lista_redes {
+    list-style: none;
     margin: 0;
-    font-size: 28px;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
 }
 
-body.modo-oscuro .Card h2 {
+.Red_social {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.Red_social a,
+.Red_social a:visited {
+    width: fit-content;
     color: white;
-}
-
-body.modo-claro .Card h2 {
-    color: #111111;
-}
-
-.Imagen_proyecto {
-    text-align: center;
-}
-
-.Imagen_proyecto img {
-    max-width: 100%;
-    height: auto;
-    border-radius: 18px;
-}
-
-body.modo-oscuro .Imagen_proyecto img {
-    border: 3px solid #7b2cbf;
-    box-shadow: 0 10px 22px rgba(123, 44, 191, 0.24);
-}
-
-body.modo-claro .Imagen_proyecto img {
-    border: 3px solid #d4a373;
-    box-shadow: 0 10px 22px rgba(212, 163, 115, 0.22);
 }

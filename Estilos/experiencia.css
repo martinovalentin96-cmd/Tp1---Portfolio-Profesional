@@ -1,3 +1,9 @@
+.Experiencia {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+}
+
 .Tarjetas {
     display: flex;
     flex-direction: column;
@@ -8,4 +14,41 @@
     display: flex;
     flex-direction: column;
     gap: 16px;
+    border-radius: 18px;
+    padding: 24px;
+}
+
+body.modo-oscuro .Card {
+    background: #1a1a22;
+    border-left: 6px solid #7b2cbf;
+}
+
+body.modo-claro .Card {
+    background: #f7ecd9;
+    border-left: 6px solid #d4a373;
+}
+
+.Card h2 {
+    margin: 0;
+    font-size: 28px;
+}
+
+body.modo-oscuro .Card h2 {
+    color: white;
+}
+
+body.modo-claro .Card h2 {
+    color: #111111;
+}
+
+.Card p {
+    margin: 0;
+    text-align: justify;
+}
+
+.Card a,
+.Card a:visited {
+    width: fit-content;
+    align-self: flex-start;
+    color: white;
 }
